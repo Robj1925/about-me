@@ -49,13 +49,12 @@ On Windows (PowerShell), use `$HOME\.claude\skills\effects` as the folder.
 
 The first run sets up the skill (about 2 minutes). Then Claude checks some frames and renders `yourvideo_effects.mp4` next to your original.
 
-## The 6 commands from the video
+## The 5 commands from the video
 
 - `/effects glitter-spotlight`: the lights go off and a gold word shines behind you.
 - `/effects noise`: your own videos pile up behind you. Give it a folder of covers or screenshots.
 - `/effects huge-strike`: one big word, then a red line crosses it out.
 - `/effects fan-build`: your covers deal into a fan behind your head.
-- `/effects backdrop-word`: a giant word drops in behind you.
 - `/effects led-sign`: the room dims and a glowing sign types itself.
 
 ## My results

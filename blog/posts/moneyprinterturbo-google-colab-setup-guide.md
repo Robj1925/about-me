@@ -3,6 +3,7 @@ title: "MoneyPrinterTurbo Setup Guide: Free AI Videos in Google Colab"
 date: "2026-12-11"
 excerpt: "MoneyPrinterTurbo makes a full video from one sentence: script, voiceover, stock footage and subtitles. This guide runs it in Google Colab with three free keys, so you install nothing and pay nothing."
 thumbnail: "assets/images/blog-thumbnails/moneyprinterturbo-google-colab-setup-guide.jpg"
+youtubeId: "ZoAQIgE3w04"
 tags:
   - AI Video
   - MoneyPrinterTurbo

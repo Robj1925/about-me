@@ -7,7 +7,7 @@ window.BLOG_POSTS = [
     "updated": null,
     "excerpt": "MoneyPrinterTurbo makes a full video from one sentence: script, voiceover, stock footage and subtitles. This guide runs it in Google Colab with three free keys, so you install nothing and pay nothing.",
     "thumbnail": "assets/images/blog-thumbnails/moneyprinterturbo-google-colab-setup-guide.jpg",
-    "youtubeId": null,
+    "youtubeId": "ZoAQIgE3w04",
     "guide": true,
     "tags": [
       "AI Video",

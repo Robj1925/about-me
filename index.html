@@ -3,10 +3,10 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Robby J — AI Engineer & Creator</title>
-  <meta name="description" content="Software engineer, AI systems builder, and content creator teaching developers how to automate their world with AI. Watch Robby on YouTube." />
-  <meta property="og:title" content="Robby J — AI Engineer & Creator" />
-  <meta property="og:description" content="I build AI systems that actually work. Software engineer, content creator, and open-source builder." />
+  <title>Robby J | Make Videos with AI</title>
+  <meta name="description" content="I use AI to make content and show you exactly how. Join the AI Academy community, hire me for AI video editing, or partner on a sponsored video." />
+  <meta property="og:title" content="Robby J | Make Videos with AI" />
+  <meta property="og:description" content="The AI pipeline that edits my channel, AI video editing for hire, and brand partnerships." />
   <meta property="og:image" content="https://automatewithrobby.fyi/assets/images/og-default.jpg" />
   <meta property="og:type" content="website" />
   <meta name="twitter:card" content="summary_large_image" />
@@ -20,7 +20,8 @@
   <link rel="manifest" href="assets/images/favicon/site.webmanifest" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400..800&family=Hanken+Grotesk:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght,SOFT,WONK@0,9..144,400..700,0..100,0..1;1,9..144,400..700,0..100,0..1&family=Spline+Sans:wght@300..700&family=Spline+Sans+Mono:wght@400..600&display=swap" />
+  <script src="js/theme.js"></script>
   <!-- Umami Analytics -->
   <script defer src="https://cloud.umami.is/script.js" data-website-id="a845ac87-58ac-49d6-aa82-b25ad58ab1b9" data-domains="automatewithrobby.fyi,www.automatewithrobby.fyi"></script>
   <!-- Google tag (gtag.js) -->
@@ -42,10 +43,12 @@
         "url": "https://automatewithrobby.fyi/",
         "image": "https://automatewithrobby.fyi/assets/images/robby-headshot.jpg",
         "jobTitle": "Software Engineer",
-        "description": "Software engineer with a Master's in Computer Science, building AI systems and automation tools. Creator of the Robby | Make Videos with AI YouTube channel and the AI Academy Skool community.",
-        "knowsAbout": ["Artificial Intelligence", "Machine Learning", "AI Automation", "Software Engineering", "Web Development"],
+        "description": "Software engineer with a Master's in Computer Science who makes videos with AI. Creator of the Robby | Make Videos with AI YouTube channel and the AI Academy Skool community.",
+        "knowsAbout": ["AI Video Editing", "AI Video Generation", "Claude Code", "Content Creation", "Software Engineering"],
         "sameAs": [
           "https://www.youtube.com/@ItsRobbyAI",
+          "https://www.tiktok.com/@its_robby_ai",
+          "https://www.instagram.com/its.robby.ai/",
           "https://github.com/robj1925",
           "https://www.skool.com/ai-academy-with-robby-6849/about"
         ]
@@ -68,25 +71,26 @@
 
 <!-- ===== MOBILE MENU ===== -->
 <div id="mobile-menu" class="mobile-menu" aria-hidden="true" aria-label="Navigation menu">
-  <a href="#services">Services</a>
-  <a href="#blog">Blog</a>
-  <a href="tools/index.html">Products</a>
+  <a href="#community">Community</a>
+  <a href="#work">Work with me</a>
+  <a href="blog/index.html">Guides</a>
+  <a href="tools/index.html">Free tools</a>
   <a href="#contact">Contact</a>
-  <a href="https://www.youtube.com/@ItsRobbyAI" target="_blank" rel="noopener" class="btn btn-primary" style="margin-top:16px">Watch on YouTube</a>
+  <a href="https://www.skool.com/ai-academy-with-robby-6849/about" target="_blank" rel="noopener" class="btn btn-primary" style="margin-top:16px">Join the AI Academy</a>
 </div>
 
 <!-- ===== NAV ===== -->
 <nav aria-label="Main navigation">
   <div class="container nav-inner">
-    <a href="#" class="nav-logo" aria-label="Robby J home">Robby J<span class="cursor" aria-hidden="true"></span></a>
+    <a href="#" class="nav-logo" aria-label="Robby J home">automatewith<b>robby</b></a>
     <ul class="nav-links" role="list">
-      <li><a href="#services">Services</a></li>
-      <li><a href="#blog">Blog</a></li>
-      <li><a href="tools/index.html">Products</a></li>
-      <li><a href="#contact">Contact</a></li>
+      <li><a href="#community">Community</a></li>
+      <li><a href="#work">Work with me</a></li>
+      <li><a href="blog/index.html">Guides</a></li>
+      <li><a href="tools/index.html">Free tools</a></li>
     </ul>
     <div class="nav-cta">
-      <a href="https://www.youtube.com/@ItsRobbyAI" target="_blank" rel="noopener" class="btn btn-primary">Watch on YouTube</a>
+      <a href="https://www.skool.com/ai-academy-with-robby-6849/about" target="_blank" rel="noopener" class="btn btn-primary">Join the AI Academy</a>
       <button class="hamburger" id="hamburger" aria-label="Toggle menu" aria-expanded="false">
         <span></span><span></span><span></span>
       </button>
@@ -98,134 +102,168 @@
 <!-- ===== HERO ===== -->
 <section id="hero" aria-label="Introduction">
   <div class="container hero-inner">
-    <div class="hero-content">
-      <p class="hero-eyebrow" data-hero="eyebrow">AI engineer, creator, and builder</p>
-      <h1 class="hero-title" data-hero="title">I build AI systems that <span>actually work.</span></h1>
-      <p class="hero-lead" data-hero="lead">Software engineer, content creator, and open-source builder. I teach developers how to automate their world with AI.</p>
-      <div class="hero-actions" data-hero="actions">
-        <a href="https://www.youtube.com/@ItsRobbyAI" target="_blank" rel="noopener" class="btn btn-primary" id="hero-yt-cta">
-          <img src="assets/images/youtube_logo.webp" alt="" style="width:20px; height:20px; object-fit:contain;" />
-          Subscribe on YouTube
-        </a>
-        <a href="#projects" class="btn btn-ghost" id="hero-projects-cta">See my projects</a>
+    <div>
+      <p class="role" data-hero="eyebrow"><i aria-hidden="true"></i>Make videos with AI</p>
+      <h1 data-hero="title">Robby&nbsp;J</h1>
+      <p class="lead" data-hero="lead">I use AI to make content, and I show you exactly how. My channel runs on an <span class="mark">AI pipeline</span> I built. Get that pipeline in my community, hire me to edit your videos, or put your tool in front of my viewers.</p>
+      <p class="hero-spec" data-hero="lead"><span>Software engineer</span><span>M.S. Computer Science</span><span>AI creator</span></p>
+      <div class="hero-cta" data-hero="actions">
+        <a href="https://www.skool.com/ai-academy-with-robby-6849/about" target="_blank" rel="noopener" class="btn btn-primary" id="hero-skool-cta">Join the AI Academy</a>
+        <a href="#work" class="btn btn-ghost" id="hero-work-cta">Work with me</a>
       </div>
+      <ul class="hero-contact" data-hero="actions" role="list">
+        <li><a href="https://www.youtube.com/@ItsRobbyAI" target="_blank" rel="noopener">YouTube @ItsRobbyAI</a></li>
+        <li><a href="https://www.tiktok.com/@its_robby_ai" target="_blank" rel="noopener">TikTok @its_robby_ai</a></li>
+        <li><a href="https://www.instagram.com/its.robby.ai/" target="_blank" rel="noopener">Instagram @its.robby.ai</a></li>
+        <li><a href="#contact" data-email="partnerships" id="hero-email-link" aria-label="Email Robby">Email</a></li>
+      </ul>
+      <ul class="stats" id="social-proof" role="list">
+        <li class="stat proof-item"><b>470,000+</b>views across platforms</li>
+        <li class="stat proof-item"><b>350+</b>videos published</li>
+        <li class="stat proof-item"><b>30 days</b>money back in the community</li>
+      </ul>
     </div>
-    <div class="hero-portrait" data-hero="portrait">
-      <div class="hero-portrait-frame">
-        <img src="assets/images/robby-headshot.jpg" alt="Robby J, software engineer and AI creator" class="hero-portrait-img" fetchpriority="high" />
+    <figure class="hero-photo" data-hero="portrait">
+      <div class="winbar" aria-hidden="true"><i></i><i></i><i></i>automatewithrobby.fyi</div>
+      <img src="assets/images/robby-headshot.jpg" alt="Robby J" width="1882" height="1050" />
+    </figure>
+  </div>
+</section>
+
+<div class="container"><hr class="rail" /></div>
+
+<!-- ===== COMMUNITY ===== -->
+<section id="community" aria-labelledby="community-heading">
+  <div class="container">
+    <div class="section-head"><h2 id="community-heading">The community</h2></div>
+    <div class="panel feature">
+      <div class="feature-copy">
+        <h3>Post your first AI-edited video in 30 days or your money back.</h3>
+        <p>AI Academy is my Skool community for creators who want AI to do the editing. You get the system that edits my channel every week, and I answer every post within 24 hours.</p>
+        <p class="price">Currently $2/month, locked for life for the first 200 members. After that it goes to $9/month.</p>
+        <a href="https://www.skool.com/ai-academy-with-robby-6849/about" target="_blank" rel="noopener" class="btn btn-primary" id="community-cta">Join the AI Academy &rarr;</a>
       </div>
-      <span class="hero-portrait-tag">Robby | Make Videos with AI</span>
+      <div class="inside">
+        <p class="inside-label">What is inside</p>
+        <ul role="list">
+          <li><b>The Content Pipeline</b>The AI system that edits my videos: script, cuts, captions, graphics, sound and thumbnail.</li>
+          <li><b>Free AI video generators</b>Every tool from my YouTube series, with step by step setup.</li>
+          <li><b>Skills and templates</b>Copy and paste files for Claude Code.</li>
+          <li><b>Bonus</b>The free tools I build, lessons on how to build your own, and full courses on the AI tools I cover.</li>
+        </ul>
+      </div>
     </div>
   </div>
 </section>
 
-<!-- ===== SOCIAL PROOF ===== -->
-<section id="social-proof" aria-label="Credentials and reach">
-  <div class="container proof-row">
-    <div class="proof-item">
-      <span class="proof-key">470,000+</span><!-- 2026-11-29: YouTube 312,517 + TikTok 72,200 (365 days) + Instagram 87,209 = 471,926 -->
-      <span class="proof-label">Combined views</span>
+<!-- ===== WORK WITH ME ===== -->
+<section id="work" aria-labelledby="work-heading">
+  <div class="container">
+    <div class="section-head"><h2 id="work-heading">Work with me</h2></div>
+    <div class="work-grid">
+      <article class="panel work-card service-card" id="brand-partnerships">
+        <p class="cat">Brand partnerships</p>
+        <h3>Your tool, working on screen, in a real build.</h3>
+        <p>I take on AI tools, developer tools and creator software that I can show working on screen. Every sponsored video is a real build or a real test, edited with the same pipeline as the rest of the channel.</p>
+        <ul class="ticks" role="list">
+          <li>A 30 to 60 second Short on YouTube Shorts, TikTok and Instagram</li>
+          <li>A dedicated long form YouTube tutorial on your tool</li>
+          <li>Your link in the description, the caption and the pinned comment</li>
+        </ul>
+        <ul class="tiles" role="list">
+          <li class="tile">66% of viewers are 25 to 44</li>
+          <li class="tile">51% of watch time is on a computer</li>
+        </ul>
+        <div class="row">
+          <a data-email="partnerships" class="btn btn-primary" id="brand-cta" style="cursor:pointer;">Ask for the media kit</a>
+          <a href="#contact" data-email="partnerships" class="email-inline" id="brand-email-link">Email</a>
+        </div>
+      </article>
+      <article class="panel work-card service-card" id="video-editing">
+        <p class="cat">Video editing</p>
+        <h3>Send me the raw recording. Get back a finished video.</h3>
+        <p>I edit Shorts and long form videos with the AI pipeline I built for my own channel. It edits my videos every week, so your video goes through a process you can watch in public first.</p>
+        <ul class="ticks" role="list">
+          <li>Silences, false starts and repeated takes cut out</li>
+          <li>Captions, graphics and sound</li>
+          <li>A thumbnail for each video</li>
+        </ul>
+        <div class="row">
+          <a data-email="partnerships" class="btn btn-primary" id="editing-cta" style="cursor:pointer;">Get a quote</a>
+          <a href="https://www.youtube.com/@ItsRobbyAI" target="_blank" rel="noopener" class="btn btn-ghost">See my edits</a>
+        </div>
+      </article>
     </div>
-    <div class="proof-item">
-      <span class="proof-key">skool-pp-cli</span>
-      <span class="proof-label">Open-source creator</span>
+    <p class="also">Need a website too? I design and build fast sites for small businesses and personal brands. <a href="services/index.html#website-build">See the website build service &rarr;</a></p>
+  </div>
+</section>
+
+<!-- ===== GUIDES (BLOG) ===== -->
+<section id="blog" aria-labelledby="blog-heading">
+  <div class="container">
+    <div class="section-head"><h2 id="blog-heading">Free guides</h2></div>
+    <div class="blog-grid" id="blog-grid" aria-live="polite">
+      <p class="blog-loading">Loading posts...</p>
     </div>
-    <div class="proof-item">
-      <span class="proof-key">AI automation</span>
-      <span class="proof-label">Systems builder</span>
-    </div>
-    <div class="proof-item">
-      <span class="proof-key">M.S.</span>
-      <span class="proof-label">Computer Science</span>
-    </div>
+    <div class="after"><a href="blog/index.html" class="btn btn-ghost" id="blog-all-link">See all guides &rarr;</a></div>
   </div>
 </section>
 
 <!-- ===== ABOUT ===== -->
 <section id="about" aria-labelledby="about-heading">
-  <div class="container about-grid">
-    <div class="about-intro">
-      <h2 id="about-heading">Robby J</h2>
-      <div class="about-tags" aria-label="Credentials">
-        <span class="about-tag-pill">Software engineer</span>
-        <span class="about-tag-pill">AI creator</span>
-        <span class="about-tag-pill">M.S. Computer Science</span>
+  <div class="container">
+    <div class="section-head"><h2 id="about-heading">About me</h2></div>
+    <div class="panel about">
+      <div class="about-copy about-intro">
+        <h3>I run my channel on an AI pipeline I built.</h3>
+        <p>I'm Robby, a software engineer with an M.S. in Computer Science. My channel is <a href="https://www.youtube.com/@ItsRobbyAI" target="_blank" rel="noopener">Robby | Make Videos with AI</a>.</p>
+        <p>My videos cover the AI tools that write, edit and generate videos, plus how to build your own tools with Claude Code. They are real workflows I run on my own channel every week, not reviews.</p>
+        <div class="row">
+          <a href="about.html" class="btn btn-ghost">Read the full story &rarr;</a>
+          <a href="https://www.youtube.com/@ItsRobbyAI" target="_blank" rel="noopener" class="btn btn-ghost">Watch on YouTube</a>
+        </div>
       </div>
-      <div class="social-links">
-        <a href="https://www.youtube.com/@ItsRobbyAI" target="_blank" rel="noopener" class="social-link" id="about-yt-link">
-          <img src="assets/images/youtube_logo.webp" alt="YouTube" />
-          YouTube
-        </a>
-        <a href="https://github.com/robj1925" target="_blank" rel="noopener" class="social-link" id="about-gh-link">
-          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 0C5.374 0 0 5.373 0 12c0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23A11.509 11.509 0 0112 5.803c1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576C20.566 21.797 24 17.3 24 12c0-6.627-5.373-12-12-12z"/></svg>
-          GitHub
-        </a>
-        <a href="https://www.skool.com/ai-academy-with-robby-6849/about" target="_blank" rel="noopener" class="social-link" id="about-skool-link">
-          <img src="assets/images/skool_logo.jpeg" alt="Skool Academy" />
-          Skool Academy
-        </a>
-        <a data-email class="social-link" id="about-email-link" aria-label="Email Robby" style="cursor: pointer;">
-          <span>✉️</span>
-        </a>
-      </div>
-    </div>
-    <div class="about-body">
-      <p class="about-bio">I'm a software engineer with a Master's in Computer Science, building AI systems and automation tools that actually ship in production.</p>
-      <p class="about-bio">On YouTube (<strong>Robby | Make Videos with AI</strong>), I break down the latest AI tools, not as a reviewer, but as someone shipping real code with them every day. I build with powerful AI frameworks and I'm obsessed with designing workflows that make developers 10x faster.</p>
-      <p class="about-bio">I also run the <a href="https://www.skool.com/ai-academy-with-robby-6849/about" target="_blank" rel="noopener"><strong>AI Academy</strong></a> Skool community, where I teach developers and power users how to build and deploy their own AI systems.</p>
-      <p class="about-bio"><strong>Automate with Robby</strong> is my home base: the site where everything I ship lives, from the free browser tools to OpenFlow and Recording Studio.</p>
+      <dl class="facts about-body">
+        <div><dt>Channel</dt><dd>Robby | Make Videos with AI</dd></div>
+        <div><dt>Videos</dt><dd>350+</dd></div>
+        <div><dt>Views</dt><dd>470,000+ across platforms</dd></div>
+        <div><dt>Degree</dt><dd>M.S. Computer Science</dd></div>
+        <div><dt>Community</dt><dd>AI Academy on Skool</dd></div>
+      </dl>
     </div>
   </div>
 </section>
 
-<!-- ===== PRODUCTS ===== -->
+<!-- ===== FREE TOOLS ===== -->
 <section id="products" aria-labelledby="products-heading">
   <div class="container">
-    <div class="home-head">
-      <h2 id="products-heading">Products</h2>
-      <p>Software I built and use every day. Try them yourself.</p>
-    </div>
+    <div class="section-head home-head"><h2 id="products-heading">Free tools I built</h2></div>
     <div class="products-grid">
-
-      <a href="https://recording-studio-7vg.pages.dev" target="_blank" rel="noopener" class="product-card" id="product-recording-studio">
-        <div class="product-shot">
-          <img src="assets/images/products/recording-studio.jpg" alt="Recording Studio: browser-based screen and camera recorder with a broadcast-console interface" loading="lazy" />
-        </div>
+      <a class="panel product-card" href="https://recording-studio-7vg.pages.dev" target="_blank" rel="noopener" id="product-recording-studio">
+        <img src="assets/images/products/recording-studio.jpg" alt="Recording Studio screenshot" loading="lazy" width="2480" height="1600" />
         <div class="product-body">
-          <div class="product-head">
-            <h3 class="product-name">Recording Studio</h3>
-            <span class="product-badge product-badge-pro">Free + Pro</span>
-          </div>
-          <p class="product-desc">A recording studio in your browser tab. Screen plus camera, green-screen keying, 4K, editor-ready MP4/MOV exports. Your footage never leaves your machine.</p>
-          <span class="product-cta">Launch the studio <span aria-hidden="true">&rarr;</span></span>
+          <p class="cat">Recording Studio<em>Free + Pro</em></p>
+          <p>A recording studio in your browser tab. Screen plus camera, green screen keying, 4K, and MP4 or MOV exports ready for your editor. Your footage stays on your machine.</p>
+          <span class="more">Launch the studio &rarr;</span>
         </div>
       </a>
-
-      <a href="https://robj1925.github.io/open-flow/" target="_blank" rel="noopener" class="product-card" id="product-openflow">
-        <div class="product-shot">
-          <img src="assets/images/products/openflow.png" alt="OpenFlow: on-device voice dictation for macOS. Talk, your Mac types." loading="lazy" />
-        </div>
+      <a class="panel product-card" href="https://robj1925.github.io/open-flow/" target="_blank" rel="noopener" id="product-openflow">
+        <img src="assets/images/products/openflow.png" alt="OpenFlow screenshot" loading="lazy" width="1200" height="630" />
         <div class="product-body">
-          <div class="product-head">
-            <h3 class="product-name">OpenFlow</h3>
-            <span class="product-badge">Free &amp; open source</span>
-          </div>
-          <p class="product-desc">On-device voice dictation for macOS. Hold a key, speak, release: your words land wherever your cursor is. No cloud, no subscription.</p>
-          <span class="product-cta">Get it for Mac <span aria-hidden="true">&rarr;</span></span>
+          <p class="cat">OpenFlow<em>Free &amp; open source</em></p>
+          <p>Voice dictation for macOS that runs on your Mac. Hold a key, speak, release: your words land where your cursor is. It needs no cloud account and no subscription.</p>
+          <span class="more">Get it for Mac &rarr;</span>
         </div>
       </a>
-
     </div>
+    <div class="after"><a href="tools/index.html" class="btn btn-ghost">All free tools &rarr;</a></div>
   </div>
 </section>
 
 <!-- ===== TESTIMONIALS ===== -->
 <section id="testimonials" aria-labelledby="testimonials-heading">
   <div class="container">
-    <div class="home-head">
-      <h2 id="testimonials-heading">What clients say</h2>
-      <p>Real outcomes from real clients, shipped end to end.</p>
-    </div>
+    <div class="section-head home-head"><h2 id="testimonials-heading">What clients say</h2></div>
     <div class="testimonials-grid">
 
       <!-- Raquel's Beauty Salon (Featured) -->
@@ -268,7 +306,7 @@
           We've been in business <strong>since 1991</strong> and this is the first time our online presence actually matches what we do. <strong>Customers mention the site when they walk in now.</strong>
         </blockquote>
         <figcaption class="quote-author">
-          <img src="assets/images/randolphs-logo.webp" alt="Randolph's Shoe Care" class="quote-avatar" style="object-fit: contain; padding: 6px; background: #fff;" />
+          <img src="assets/images/randolphs-logo.webp" alt="Randolph's Shoe Care" class="quote-avatar" style="object-fit: contain; padding: 6px; background: #fff; border-radius: 50%;" />
           <span class="quote-author-info">
             <span class="quote-name">Randolph</span>
             <span class="quote-role">Owner, Randolph's Shoe Care, Central NJ</span>
@@ -280,209 +318,44 @@
   </div>
 </section>
 
-<!-- ===== SERVICES ===== -->
-<section id="services" aria-labelledby="services-heading">
-  <div class="container">
-    <div class="home-head">
-      <h2 id="services-heading">Work with me</h2>
-      <p>Consulting engagements for teams and builders ready to ship AI systems that actually work.</p>
-    </div>
-    <div class="services-layout">
-      <article class="service-card service-primary">
-        <span class="recommended-badge">Recommended</span>
-        <div class="service-primary-grid">
-          <div class="service-primary-lead">
-            <div class="service-icon" aria-hidden="true">💬</div>
-            <h3 class="service-title">AI consultation</h3>
-            <p class="service-desc">Book a 1-on-1 session to pick my brain on anything AI, whether you need troubleshooting or tool guidance.</p>
-          </div>
-          <div class="service-primary-detail">
-            <ul class="service-features">
-              <li>60-minute deep dive video call</li>
-              <li>Troubleshoot developer and agent tools</li>
-              <li>Custom AI strategy and advice</li>
-            </ul>
-            <span class="service-price">Contact for booking</span>
-            <div class="service-cta-row">
-              <a data-email class="btn btn-primary" id="service-agent-cta" style="cursor:pointer;">Book a session</a>
-              <a href="services/index.html#ai-consultation" class="service-learn">Learn more</a>
-            </div>
-          </div>
-        </div>
-      </article>
-      <article class="service-card">
-        <div class="service-icon" aria-hidden="true">🔍</div>
-        <h3 class="service-title">AI audit</h3>
-        <p class="service-desc">A deep review of your codebase and workflows to identify high-impact AI automation opportunities.</p>
-        <ul class="service-features">
-          <li>Codebase and workflow analysis</li>
-          <li>Prioritized opportunity report</li>
-          <li>30-minute readout call</li>
-        </ul>
-        <span class="service-price">Contact for quote</span>
-        <div class="service-cta-row">
-          <a data-email class="btn btn-primary" id="service-audit-cta" style="cursor:pointer;">Request an audit</a>
-          <a href="services/index.html#ai-audit" class="service-learn">Learn more</a>
-        </div>
-      </article>
-      <article class="service-card">
-        <div class="service-icon" aria-hidden="true">🌐</div>
-        <h3 class="service-title">Website build</h3>
-        <p class="service-desc">I design and build fast, modern personal websites: portfolio sites, landing pages, and personal brands. Clean code, optimized for Google search from day one.</p>
-        <ul class="service-features">
-          <li>Custom design tailored to your brand</li>
-          <li>SEO-ready from launch (canonical tags, sitemap, structured metadata)</li>
-          <li>Deployed on GitHub Pages with a custom domain</li>
-        </ul>
-        <span class="service-price">Contact for quote</span>
-        <div class="service-cta-row">
-          <a data-email class="btn btn-primary" id="service-website-cta" style="cursor:pointer;">Start a build</a>
-          <a href="services/index.html#website-build" class="service-learn">Learn more</a>
-        </div>
-      </article>
-    </div>
-  </div>
-</section>
-
-<!-- ===== VIDEOS ===== -->
-<section id="videos" aria-labelledby="videos-heading">
-  <div class="container">
-    <div class="home-head">
-      <h2 id="videos-heading">Latest videos</h2>
-      <p>Real tutorials from someone who is actually shipping code with AI every day.</p>
-    </div>
-  </div>
-  <div class="video-rail" role="list" aria-label="Latest videos">
-    <a href="https://www.youtube.com/watch?v=43yvFUIPyOM" target="_blank" rel="noopener" class="video-card" role="listitem">
-      <div class="video-thumb-wrap">
-        <img src="https://i1.ytimg.com/vi/43yvFUIPyOM/hqdefault.jpg" alt="How to Master Google Flow's Agent Mode for Professional AI Video Production thumbnail" class="video-thumb" loading="lazy" />
-        <span class="video-play" aria-hidden="true">▶</span>
-      </div>
-      <div class="video-card-body">
-        <span class="video-tag">AI video</span>
-        <h3 class="video-title">How to Master Google Flow's Agent Mode for Professional AI Video Production</h3>
-        <span class="video-date">June 2026</span>
-      </div>
-    </a>
-    <a href="https://www.youtube.com/watch?v=teKF78kX6u0" target="_blank" rel="noopener" class="video-card" role="listitem">
-      <div class="video-thumb-wrap">
-        <img src="https://i1.ytimg.com/vi/teKF78kX6u0/hqdefault.jpg" alt="Claude Mythos 5 Explained: The AI Built for Hackers and Scientists thumbnail" class="video-thumb" loading="lazy" />
-        <span class="video-play" aria-hidden="true">▶</span>
-      </div>
-      <div class="video-card-body">
-        <span class="video-tag">AI models</span>
-        <h3 class="video-title">Claude Mythos 5 Explained: The AI Built for Hackers and Scientists</h3>
-        <span class="video-date">June 2026</span>
-      </div>
-    </a>
-    <a href="https://www.youtube.com/watch?v=o4YKj2Rebpo" target="_blank" rel="noopener" class="video-card" role="listitem">
-      <div class="video-thumb-wrap">
-        <img src="https://i4.ytimg.com/vi/o4YKj2Rebpo/hqdefault.jpg" alt="I Scraped Thousands of Free Leads Using Antigravity (Insane Results) thumbnail" class="video-thumb" loading="lazy" />
-        <span class="video-play" aria-hidden="true">▶</span>
-      </div>
-      <div class="video-card-body">
-        <span class="video-tag">Automation</span>
-        <h3 class="video-title">I Scraped Thousands of Free Leads Using Antigravity (Insane Results)</h3>
-        <span class="video-date">May 2026</span>
-      </div>
-    </a>
-  </div>
-  <div class="container home-more">
-    <a href="https://www.youtube.com/@ItsRobbyAI" target="_blank" rel="noopener" class="btn btn-ghost" id="all-videos-btn">View all videos</a>
-  </div>
-</section>
-
-<!-- ===== BLOG ===== -->
-<section id="blog" aria-labelledby="blog-heading">
-  <div class="container">
-    <div class="home-head">
-      <h2 id="blog-heading">Latest posts</h2>
-      <p>Written deep dives and guides on AI engineering, automation, and developer tools.</p>
-    </div>
-    <div class="blog-grid" id="blog-grid" aria-live="polite">
-      <!-- Populated by blog/posts-data.js -->
-    </div>
-    <div class="home-more">
-      <a href="blog/index.html" class="btn btn-ghost" id="all-posts-btn">View all posts</a>
-    </div>
-  </div>
-</section>
-
-<!-- ===== PROJECTS ===== -->
+<!-- ===== OPEN SOURCE ===== -->
 <section id="projects" aria-labelledby="projects-heading">
   <div class="container">
-    <div class="home-head">
-      <h2 id="projects-heading">What I've built</h2>
-      <p>Open-source tools and AI systems I've shipped in production.</p>
+    <div class="section-head home-head"><h2 id="projects-heading">Open source</h2></div>
+    <div class="proj-grid">
+      <a class="panel proj-row" href="https://github.com/Robj1925/youtube-zero-api-scraper" target="_blank" rel="noopener">
+        <p class="cat">Go + Python</p>
+        <h3>YouTube Zero-API Scraper</h3>
+        <p>Pulls YouTube channel and video metrics with no API key and no quota limits. A FastAPI scraper paired with a Go CLI that also runs as an MCP server for AI agents.</p>
+        <span class="more">View on GitHub &rarr;</span>
+      </a>
+      <a class="panel proj-row" href="https://github.com/Robj1925/google-maps-scraper" target="_blank" rel="noopener">
+        <p class="cat">Python</p>
+        <h3>Google Maps Lead Scraper</h3>
+        <p>Finds local businesses with no website, pulls their contact info, and looks for their emails. It saves as it goes and removes duplicates.</p>
+        <span class="more">View on GitHub &rarr;</span>
+      </a>
+      <a class="panel proj-row" href="https://github.com/Robj1925/chrome-productivity-blocker" target="_blank" rel="noopener">
+        <p class="cat">Chrome extension</p>
+        <h3>Productivity Blocker</h3>
+        <p>Blocks distracting sites during your work hours and hides the infinite feeds on YouTube, X and LinkedIn. A password lets you through when you need it.</p>
+        <span class="more">View on GitHub &rarr;</span>
+      </a>
     </div>
-    <ul class="proj-list" role="list">
-      <li class="proj-row">
-        <div class="proj-body">
-          <div class="proj-head">
-            <h3 class="proj-title">skool-pp-cli</h3>
-            <span class="proj-tag">Go CLI</span>
-          </div>
-          <p class="proj-desc">A high-performance Go CLI for Skool community owners. Sync data, run deep analytics, predict churn, and publish content straight from the terminal.</p>
-        </div>
-        <a href="https://github.com/Robj1925/skool-pp-cli" target="_blank" rel="noopener" class="proj-link" id="project-skool-cli-link">
-          View on GitHub <span aria-hidden="true">→</span>
-        </a>
-      </li>
-      <li class="proj-row">
-        <div class="proj-body">
-          <div class="proj-head">
-            <h3 class="proj-title">YouTube Zero-API Scraper</h3>
-            <span class="proj-tag">Go + Python</span>
-          </div>
-          <p class="proj-desc">Pulls real-time YouTube channel and video metrics with no API key and no quota limits. A FastAPI scraper paired with a Go CLI that also runs as an MCP server for AI agents.</p>
-        </div>
-        <a href="https://github.com/Robj1925/youtube-zero-api-scraper" target="_blank" rel="noopener" class="proj-link" id="project-yt-scraper-link">
-          View on GitHub <span aria-hidden="true">→</span>
-        </a>
-      </li>
-      <li class="proj-row">
-        <div class="proj-body">
-          <div class="proj-head">
-            <h3 class="proj-title">Google Maps Lead Scraper</h3>
-            <span class="proj-tag">Python</span>
-          </div>
-          <p class="proj-desc">Finds local businesses with no website (prime prospects for a build), pulls their contact info, and hunts down emails. No Maps API, with incremental saving and automatic dedup.</p>
-        </div>
-        <a href="https://github.com/Robj1925/google-maps-scraper" target="_blank" rel="noopener" class="proj-link" id="project-maps-scraper-link">
-          View on GitHub <span aria-hidden="true">→</span>
-        </a>
-      </li>
-      <li class="proj-row">
-        <div class="proj-body">
-          <div class="proj-head">
-            <h3 class="proj-title">Productivity Blocker</h3>
-            <span class="proj-tag">Chrome Extension</span>
-          </div>
-          <p class="proj-desc">A Chrome MV3 extension that blocks distracting sites during your work hours and hides the infinite feeds on YouTube, X, and LinkedIn. Salted password bypass when you need it.</p>
-        </div>
-        <a href="https://github.com/Robj1925/chrome-productivity-blocker" target="_blank" rel="noopener" class="proj-link" id="project-blocker-link">
-          View on GitHub <span aria-hidden="true">→</span>
-        </a>
-      </li>
-    </ul>
   </div>
 </section>
 
 <!-- ===== CONTACT ===== -->
 <section id="contact" aria-labelledby="contact-heading">
   <div class="container">
-    <div class="contact-band">
-      <div class="contact-copy">
-        <h2 id="contact-heading">Let's build something awesome</h2>
-        <p>Have an automation project in mind or want to book an AI consultation? Hit the button and send me a message.</p>
-      </div>
-      <div class="contact-action">
-        <a data-email class="btn btn-primary" id="contact-cta-btn" style="cursor: pointer;">Email me directly</a>
-      </div>
+    <div class="panel contact-card contact-band">
+      <h2 id="contact-heading">Tell me what you want to make.</h2>
+      <p>Brand deals, video editing work, or a question about the community. One inbox takes all three.</p>
+      <a href="#contact" data-email="partnerships" class="email" id="contact-email-link">Email</a>
+      <div class="row center"><a data-email="partnerships" class="btn btn-primary" id="contact-cta-btn" style="cursor: pointer;">Email me</a></div>
     </div>
   </div>
 </section>
-
 </main>
 
 <!-- ===== FOOTER ===== -->
@@ -491,20 +364,21 @@
     <div class="footer-grid">
       <div class="footer-brand">
         <span class="footer-brand-name">Robby J</span>
-        <p>Building AI systems and teaching developers how to automate their world.</p>
+        <p>I use AI to make content, and I show you exactly how.</p>
       </div>
       <div>
-        <p class="footer-heading">Quick Links</p>
+        <p class="footer-heading">Site</p>
         <ul class="footer-links">
           <li><a href="about.html">About Robby</a></li>
-          <li><a href="#projects">Projects</a></li>
+          <li><a href="#community">Community</a></li>
+          <li><a href="#work">Work with me</a></li>
           <li><a href="services/index.html">Services</a></li>
-          <li><a href="blog/index.html">Blog</a></li>
+          <li><a href="blog/index.html">Guides</a></li>
           <li><a href="#contact">Contact</a></li>
         </ul>
       </div>
       <div>
-        <p class="footer-heading">Free Tools</p>
+        <p class="footer-heading">Free tools</p>
         <ul class="footer-links">
           <li><a href="tools/mic-test.html">Mic test</a></li>
           <li><a href="tools/webcam-test.html">Webcam test</a></li>
@@ -528,22 +402,24 @@
         <p class="footer-heading">Connect</p>
         <ul class="footer-links">
           <li><a href="https://www.youtube.com/@ItsRobbyAI" target="_blank" rel="noopener">YouTube</a></li>
+          <li><a href="https://www.tiktok.com/@its_robby_ai" target="_blank" rel="noopener">TikTok</a></li>
+          <li><a href="https://www.instagram.com/its.robby.ai/" target="_blank" rel="noopener">Instagram</a></li>
+          <li><a href="https://www.skool.com/ai-academy-with-robby-6849/about" target="_blank" rel="noopener">AI Academy on Skool</a></li>
           <li><a href="https://github.com/robj1925" target="_blank" rel="noopener">GitHub</a></li>
-          <li><a href="https://www.skool.com/ai-academy-with-robby-6849/about" target="_blank" rel="noopener">Skool Academy</a></li>
-          <li><a href="#" data-email id="footer-email-link" aria-label="Send email">Email</a></li>
+          <li><a href="#" data-email="partnerships" id="footer-email-link" aria-label="Send email">Email</a></li>
         </ul>
       </div>
     </div>
     <div class="footer-bottom">
-      <span>© 2026 Robby J · Automate with Robby · Built with care and AI</span>
+      <span>© 2026 Robby J · Automate with Robby</span>
     </div>
   </div>
 </footer>
 
 <script src="blog/posts-data.js?v=1.0.3" defer></script>
-<script src="js/main.js?v=1.0.3" defer></script>
+<script src="js/main.js?v=1.1.0" defer></script>
 <script src="js/vendor/gsap.min.js" defer></script>
 <script src="js/vendor/ScrollTrigger.min.js" defer></script>
-<script src="js/home-motion.js?v=1.0.0" defer></script>
+<script src="js/home-motion.js?v=1.1.0" defer></script>
 </body>
 </html>

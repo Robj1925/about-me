@@ -149,11 +149,12 @@ ${JSON.stringify({ '@context': 'https://schema.org', '@graph': ldGraph }, null, 
   <link rel="canonical" href="https://automatewithrobby.fyi/blog/${slug}.html" />
   ${jsonLd}
   <link rel="stylesheet" href="../css/styles.css" />
+  <script src="/js/theme.js"></script>
   <link rel="stylesheet" href="../css/post.css" />
   <link rel="icon" type="image/png" href="../assets/images/favicon/favicon-96x96.png" sizes="96x96" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400..800&family=Hanken+Grotesk:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght,SOFT,WONK@0,9..144,400..700,0..100,0..1;1,9..144,400..700,0..100,0..1&family=Spline+Sans:wght@300..700&family=Spline+Sans+Mono:wght@400..600&display=swap" />
   <!-- Umami Analytics -->
   <script defer src="https://cloud.umami.is/script.js" data-website-id="a845ac87-58ac-49d6-aa82-b25ad58ab1b9" data-domains="automatewithrobby.fyi,www.automatewithrobby.fyi"></script>
   <!-- Google tag (gtag.js) -->
@@ -168,8 +169,8 @@ ${JSON.stringify({ '@context': 'https://schema.org', '@graph': ldGraph }, null, 
 <body>
 
 <!-- ===== SKOOL BANNER ===== -->
-<div class="skool-banner" style="background: var(--accent); color: var(--accent-ink); text-align: center; padding: 12px; font-weight: 600; font-family: var(--font-display);">
-  Want to learn how to save time and money with AI? -> <a href="https://www.skool.com/ai-academy-with-robby-6849/about" style="color: var(--accent-ink); text-decoration: underline; margin-left: 5px;">https://www.skool.com/ai-academy-with-robby-6849/about</a>
+<div class="skool-banner" style="background:var(--accent);color:var(--accent-ink);text-align:center;padding:10px 12px;font-weight:500;font-family:var(--font-mono);font-size:0.8rem;letter-spacing:.04em;">
+  Post your first AI-edited video in 30 days or your money back → <a href="https://www.skool.com/ai-academy-with-robby-6849/about" style="color:var(--accent-ink);text-decoration:underline;margin-left:5px;">Join the AI Academy</a>
 </div>
 
 <!-- ===== PROGRESS BAR ===== -->
@@ -338,16 +339,17 @@ function blogIndexTemplate(posts) {
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Blog — Robby J</title>
-  <meta name="description" content="Written guides, deep dives, and tutorials on AI engineering, automation, and developer tools from Robby J." />
+  <meta name="description" content="Setup guides and tutorials for the AI tools that write, edit and generate videos, from Robby J." />
   <meta property="og:title" content="Blog — Robby J" />
-  <meta property="og:description" content="Written guides, deep dives, and tutorials on AI engineering and automation." />
+  <meta property="og:description" content="Setup guides and tutorials for the AI tools that write, edit and generate videos." />
   <meta property="og:type" content="website" />
   <link rel="canonical" href="https://automatewithrobby.fyi/blog/" />
   <link rel="stylesheet" href="../css/styles.css" />
+  <script src="/js/theme.js"></script>
   <link rel="icon" type="image/png" href="../assets/images/favicon/favicon-96x96.png" sizes="96x96" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400..800&family=Hanken+Grotesk:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght,SOFT,WONK@0,9..144,400..700,0..100,0..1;1,9..144,400..700,0..100,0..1&family=Spline+Sans:wght@300..700&family=Spline+Sans+Mono:wght@400..600&display=swap" />
   <!-- Umami Analytics -->
   <script defer src="https://cloud.umami.is/script.js" data-website-id="a845ac87-58ac-49d6-aa82-b25ad58ab1b9" data-domains="automatewithrobby.fyi,www.automatewithrobby.fyi"></script>
   <!-- Google tag (gtag.js) -->
@@ -362,8 +364,8 @@ function blogIndexTemplate(posts) {
 <body>
 
 <!-- ===== SKOOL BANNER ===== -->
-<div class="skool-banner" style="background: var(--accent); color: var(--accent-ink); text-align: center; padding: 12px; font-weight: 600; font-family: var(--font-display);">
-  Want to learn how to save time and money with AI? -> <a href="https://www.skool.com/ai-academy-with-robby-6849/about" style="color: var(--accent-ink); text-decoration: underline; margin-left: 5px;">https://www.skool.com/ai-academy-with-robby-6849/about</a>
+<div class="skool-banner" style="background:var(--accent);color:var(--accent-ink);text-align:center;padding:10px 12px;font-weight:500;font-family:var(--font-mono);font-size:0.8rem;letter-spacing:.04em;">
+  Post your first AI-edited video in 30 days or your money back → <a href="https://www.skool.com/ai-academy-with-robby-6849/about" style="color:var(--accent-ink);text-decoration:underline;margin-left:5px;">Join the AI Academy</a>
 </div>
 
 <!-- ===== NAV ===== -->
@@ -384,12 +386,12 @@ function blogIndexTemplate(posts) {
       <div class="section-header">
         <span class="section-tag">// all_posts</span>
         <h1 id="blog-index-heading">Blog</h1>
-        <p>Written guides, deep dives, and tutorials on AI engineering and automation.</p>
+        <p>Setup guides and tutorials for the AI tools that write, edit and generate videos.</p>
         <div class="skool-promo-card" style="margin-top: 1.5rem; padding: 1.25rem; background: var(--accent-soft); border: 1px solid var(--border); border-radius: var(--radius); text-align: left; display: inline-flex; align-items: center; gap: 1rem; max-width: 600px;">
           <div style="font-size: 2rem;">🎓</div>
           <div>
-            <h4 style="margin: 0; font-family: var(--font-display); font-size: 1.1rem; color: var(--ink);">Join the AI Academy Community</h4>
-            <p style="margin: 0.25rem 0 0 0; font-size: 0.9rem; color: var(--ink-muted); line-height: 1.4;">Master AI engineering, access automated workflows, and connect with other builders. <a href="https://www.skool.com/ai-academy-with-robby-6849/about" target="_blank" rel="noopener" style="color: var(--accent); text-decoration: underline; font-weight: 500;">Join on Skool →</a></p>
+            <h4 style="margin: 0; font-family: var(--font-display); font-size: 1.1rem; color: var(--ink);">Post your first AI-edited video in 30 days or your money back</h4>
+            <p style="margin: 0.25rem 0 0 0; font-size: 0.9rem; color: var(--ink-muted); line-height: 1.4;">AI Academy gives you the AI pipeline that edits my channel, with setup steps for every tool. <a href="https://www.skool.com/ai-academy-with-robby-6849/about" target="_blank" rel="noopener" style="color: var(--accent); text-decoration: underline; font-weight: 500;">Join on Skool →</a></p>
           </div>
         </div>
       </div>

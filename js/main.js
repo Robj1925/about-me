@@ -52,8 +52,13 @@ document.querySelectorAll('a[href^="#"]:not([href="#"])').forEach(a => {
 
   let toastTimeout;
 
+  // Built from two parts so the address is not in the HTML source.
+  const partnerEmail = ['partnerships', 'automatewithrobby.fyi'].join('@');
+  const fallbackEmail = displayEmail;
+
   const links = document.querySelectorAll('[data-email]');
   links.forEach(el => {
+    const displayEmail = el.dataset.email === 'partnerships' ? partnerEmail : fallbackEmail;
     if (el.tagName === 'A') {
       const isButton = el.classList.contains('btn');
       const isSocial = el.classList.contains('social-link');
@@ -82,6 +87,8 @@ document.querySelectorAll('a[href^="#"]:not([href="#"])').forEach(a => {
         navigator.clipboard.writeText(displayEmail).catch(() => {});
         
         // Show Toast
+        const th = toast.querySelector('.toast-header');
+        if (th) th.textContent = displayEmail + ' copied';
         toast.classList.add('show');
         clearTimeout(toastTimeout);
         toastTimeout = setTimeout(() => {
@@ -109,7 +116,7 @@ document.querySelectorAll('a[href^="#"]:not([href="#"])').forEach(a => {
   const posts = window.BLOG_POSTS;
 
   if (!posts || posts.length === 0) {
-    grid.innerHTML = '<p style="color:var(--text-muted);text-align:center;padding:48px 0">No posts yet — check back soon!</p>';
+    grid.innerHTML = '<p style="color:var(--text-muted);text-align:center;padding:48px 0">No posts yet. Check back soon.</p>';
     return;
   }
 
@@ -130,7 +137,7 @@ document.querySelectorAll('a[href^="#"]:not([href="#"])').forEach(a => {
           <p class="blog-excerpt">${p.excerpt}</p>
           <div style="display:flex;justify-content:space-between;align-items:center;margin-top:auto;padding-top:12px">
             <span class="blog-date">${date}</span>
-            <span style="font-size:0.85rem;color:var(--accent-cyan);font-weight:500">Read article →</span>
+            <span class="more">Read guide →</span>
           </div>
         </div>
       </a>`;

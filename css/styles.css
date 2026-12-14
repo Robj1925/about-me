@@ -1,34 +1,51 @@
+@import url('https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght,SOFT,WONK@0,9..144,400..700,0..100,0..1;1,9..144,400..700,0..100,0..1&family=Spline+Sans:wght@300..700&family=Spline+Sans+Mono:wght@400..600&display=swap');
 /* =========================================================================
-   styles.css — Shared design system (light "design-engineer portfolio")
-   Cascades to homepage + blog + tools + services + compare.
-   Light theme, single committed cobalt accent, refined restraint.
+   styles.css — Shared design system ("jade paper": dark grid paper, serif
+   display, mono labels, bracket cards). Cascades to homepage + blog + tools
+   + services + compare. Dark default, light with [data-theme=light].
    ========================================================================= */
 
 /* ===== TOKENS ===== */
+/* Jade theme. Dark is the default; [data-theme=light] is the cream paper version.
+   Old token names (--bg, --surface, --accent, --ink ...) are kept so every page follows. */
 :root {
-  /* Core palette (OKLCH) */
-  --bg:            oklch(98.4% 0.003 80);   /* warm off-white */
-  --surface:       #ffffff;                 /* cards / raised */
-  --surface-2:     oklch(96.5% 0.005 80);   /* alternating / sunken sections */
-  --ink:           oklch(24% 0.02 60);      /* primary text, warm near-black */
-  --ink-muted:     oklch(46% 0.02 60);      /* secondary text (>=4.5:1 on bg) */
-  --ink-faint: oklch(52% 0.019 60);     /* metadata only */
-  --accent:        oklch(52% 0.20 258);     /* committed cobalt */
-  --accent-hover:  oklch(46% 0.20 258);
-  --accent-ink:    #ffffff;                 /* text on accent */
-  --accent-soft:   oklch(95% 0.035 258);    /* pale cobalt wash */
-  --border:        oklch(91% 0.006 70);     /* hairline */
-  --border-strong: oklch(83% 0.008 70);
-  --shadow-sm: 0 1px 2px rgba(38,32,26,.06);
-  --shadow-md: 0 10px 30px -12px rgba(38,32,26,.14);
+  color-scheme: dark;
+  --bg:            #101D1C;   /* paper */
+  --surface:       #172726;   /* cards */
+  --surface-2:     #0B1615;   /* sunken sections, footer */
+  --card-sunk:     #111F1E;
+  --card-hover:    #1D3231;
+  --ink:           #E8E2D4;
+  --ink-muted:     #A4BBB8;
+  --ink-faint:     #8CA5A1;
+  --accent:        #2FD3BC;   /* jade */
+  --accent-hover:  #5BDFCB;
+  --accent-ink:    #0B1615;   /* text on accent and on --deep */
+  --accent-soft:   #173231;   /* callout wash */
+  --deep:          #A6E6DB;   /* headings, primary buttons */
+  --mid:           #5BDFCB;
+  --gold:          #E3BE4A;
+  --border:        #294240;
+  --border-strong: #3A5855;
+  --accent-rgb:    47,211,188;
+  --glow-b:        rgba(25,110,100,.24);
+  --grain:         .05;
+  --shadow-sm: 0 6px 18px -8px rgba(0,0,0,.7);
+  --shadow-md: 0 1px 0 rgba(0,0,0,.2), 0 14px 30px -22px rgba(0,0,0,.85);
 
-  --radius: 12px;
-  --radius-sm: 10px;
+  --bracket:     rgba(var(--accent-rgb), .5);
+  --grid-line:   rgba(var(--accent-rgb), .055);
+  --glow-a:      rgba(var(--accent-rgb), .1);
+  --accent-glow: rgba(var(--accent-rgb), .16);
+  --grid-size: 24px;
+
+  --radius: 14px;
+  --radius-sm: 8px;
   --radius-pill: 999px;
 
-  --font-display: 'Bricolage Grotesque', 'Hanken Grotesk', sans-serif;
-  --font-body: 'Hanken Grotesk', system-ui, sans-serif;
-  --font-mono: 'JetBrains Mono', ui-monospace, monospace;
+  --font-display: 'Fraunces', 'Hoefler Text', Georgia, serif;
+  --font-body: 'Spline Sans', 'Inter', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --font-mono: 'Spline Sans Mono', ui-monospace, 'SF Mono', Menlo, monospace;
 
   --transition: .22s cubic-bezier(.22,1,.36,1);
 
@@ -41,12 +58,10 @@
   --space-2: 8px;  --space-3: 12px; --space-4: 16px;
   --space-5: 20px; --space-6: 24px; --space-7: 28px; --space-8: 40px;
 
-  /* ---- Backward-compat aliases (map old token names onto new palette) ----
-     post.css / js/main.js / older markup reference these. Every one resolves
-     to a sensible light value so nothing renders broken. */
+  /* ---- Backward-compat aliases (older markup and post.css use these) ---- */
   --text:            var(--ink);
   --text-primary:    var(--ink);
-  --text-secondary:  var(--ink);          /* reading body -> full contrast */
+  --text-secondary:  var(--ink);
   --text-muted:      var(--ink-muted);
   --bg-card:         var(--surface);
   --accent-purple:   var(--accent);
@@ -58,9 +73,20 @@
   --glass-bg:        var(--surface);
   --glass-border:    var(--border);
   --font-heading:    var(--font-display);
-  --radius-lg:       12px;                 /* clamp legacy 16px -> spec max 12 */
-  --glow-amber:      none;                 /* no glow in the light system */
+  --radius-lg:       14px;
+  --glow-amber:      none;
   --glow-cyan:       none;
+}
+:root[data-theme=light] {
+  color-scheme: light;
+  --bg: #F1EADA; --surface: #FBF8EF; --surface-2: #ECE3CF; --card-sunk: #F4EEDD; --card-hover: #F5EFDF;
+  --ink: #221D14; --ink-muted: #6C6350; --ink-faint: #6F6653;
+  --accent: #0F7F73; --accent-hover: #15574F; --accent-ink: #FBF8EF; --accent-soft: #DFEEEA;
+  --deep: #15574F; --mid: #278C80; --gold: #A38320;
+  --border: #D5C9AC; --border-strong: #BFB291;
+  --accent-rgb: 15,127,115; --glow-b: rgba(21,87,79,.07); --grain: .035;
+  --shadow-sm: 0 6px 18px -8px rgba(34,29,20,.45);
+  --shadow-md: 0 1px 0 rgba(34,29,20,.04), 0 14px 30px -22px rgba(34,29,20,.45);
 }
 
 /* ===== RESET ===== */
@@ -70,7 +96,12 @@ body {
   font-family: var(--font-body);
   font-size: 1.0625rem;
   line-height: 1.6;
-  background: var(--bg);
+  background-color: var(--bg);
+  background-image:
+    radial-gradient(circle at 18% -8%, var(--glow-a), transparent 42%),
+    radial-gradient(circle at 92% 4%, var(--glow-b), transparent 38%),
+    repeating-linear-gradient(0deg, var(--grid-line) 0 1px, transparent 1px var(--grid-size)),
+    repeating-linear-gradient(90deg, var(--grid-line) 0 1px, transparent 1px var(--grid-size));
   color: var(--ink);
   overflow-x: clip;                        /* clip, not hidden -> keeps sticky nav */
   -webkit-font-smoothing: antialiased;
@@ -84,13 +115,15 @@ button { font-family: inherit; }
 /* ===== TYPOGRAPHY ===== */
 h1, h2, h3, h4 {
   font-family: var(--font-display);
-  color: var(--ink);
+  font-optical-sizing: auto;
+  font-variation-settings: "opsz" 72, "SOFT" 20, "WONK" 1;
+  color: var(--deep);
   line-height: 1.1;
   text-wrap: balance;
 }
-h1 { font-size: clamp(2.4rem, 5vw, 3.6rem); font-weight: 700; letter-spacing: -0.03em; line-height: 1.04; }
-h2 { font-size: clamp(1.9rem, 4vw, 3.1rem); font-weight: 700; letter-spacing: -0.02em; line-height: 1.06; }
-h3 { font-size: clamp(1.2rem, 2vw, 1.55rem); font-weight: 600; letter-spacing: -0.01em; line-height: 1.2; }
+h1 { font-size: clamp(2.4rem, 5vw, 3.6rem); font-weight: 600; letter-spacing: -0.02em; line-height: 1; font-variation-settings: "opsz" 144, "SOFT" 24, "WONK" 1; }
+h2 { font-size: clamp(1.8rem, 3.6vw, 2.7rem); font-weight: 600; letter-spacing: -0.015em; line-height: 1.08; }
+h3 { font-size: clamp(1.2rem, 2vw, 1.5rem); font-weight: 600; letter-spacing: -0.012em; line-height: 1.18; }
 h4 { font-size: 1rem; font-weight: 600; letter-spacing: -0.01em; }
 p { text-wrap: pretty; }
 code, .mono { font-family: var(--font-mono); }
@@ -115,15 +148,16 @@ section { padding: clamp(64px, 9vw, 112px) 0; }
 /* ===== BUTTONS ===== */
 .btn {
   display: inline-flex; align-items: center; justify-content: center; gap: 8px;
-  min-height: 48px; padding: 0 24px; border-radius: var(--radius-sm);
-  font-family: var(--font-body); font-size: 1rem; font-weight: 600; line-height: 1;
+  min-height: 46px; padding: 0 20px; border-radius: var(--radius-sm);
+  font-family: var(--font-mono); font-size: 0.75rem; font-weight: 500; line-height: 1;
+  letter-spacing: .1em; text-transform: uppercase;
   cursor: pointer; border: 1px solid transparent; transition: var(--transition);
   text-align: center; white-space: nowrap;
 }
-.btn-primary { background: var(--accent); color: var(--accent-ink); }
-.btn-primary:hover { background: var(--accent-hover); transform: translateY(-1px); box-shadow: var(--shadow-sm); }
-.btn-ghost { background: transparent; color: var(--ink); border-color: var(--border-strong); }
-.btn-ghost:hover { border-color: var(--accent); color: var(--accent); transform: translateY(-1px); }
+.btn-primary { background: var(--deep); border-color: var(--deep); color: var(--accent-ink); box-shadow: var(--shadow-sm); }
+.btn-primary:hover { background: var(--accent); border-color: var(--accent); box-shadow: 0 0 0 3px var(--accent-glow); }
+.btn-ghost { background: var(--surface); color: var(--ink); border-color: var(--border); }
+.btn-ghost:hover { background: var(--card-hover); border-color: var(--accent); color: var(--deep); }
 
 /* ===== NAV ===== */
 nav {
@@ -138,17 +172,24 @@ nav {
 nav.scrolled { padding: 9px 0; box-shadow: var(--shadow-sm); background: color-mix(in oklab, var(--bg) 92%, transparent); }
 .nav-inner { display: flex; align-items: center; justify-content: space-between; gap: 24px; }
 .nav-logo {
-  font-family: var(--font-display); font-size: 1.3rem; font-weight: 700;
-  color: var(--ink); display: inline-flex; align-items: center; gap: 2px;
-  letter-spacing: -0.02em;
+  font-family: var(--font-display); font-size: 1.3rem; font-weight: 600;
+  color: var(--deep); display: inline-flex; align-items: center; gap: 2px;
+  letter-spacing: -0.01em;
 }
 .nav-logo .cursor {
   display: inline-block; width: 7px; height: 7px; border-radius: 2px;
   background: var(--accent); margin-left: 4px;
 }
-.nav-links { display: flex; align-items: center; gap: 30px; }
-.nav-links a { color: var(--ink-muted); font-size: 0.95rem; font-weight: 500; transition: color var(--transition); }
-.nav-links a:hover { color: var(--ink); }
+.nav-links { display: flex; align-items: center; gap: 22px; }
+.nav-links a { color: var(--ink); font-family: var(--font-mono); font-size: 0.8rem; font-weight: 600; letter-spacing: .09em; text-transform: uppercase; transition: color var(--transition); }
+.nav-links a:hover { color: var(--deep); }
+.nav-cta .btn { min-height: 36px; padding: 0 12px; }
+.theme-toggle {
+  width: 32px; height: 32px; border-radius: 7px; border: 1px solid var(--border);
+  background: var(--surface); color: var(--gold); font-size: 13px; line-height: 1;
+  display: inline-grid; place-items: center; cursor: pointer; flex: none;
+}
+.theme-toggle:hover { border-color: var(--accent); }
 .nav-cta { display: flex; align-items: center; gap: 16px; }
 
 .hamburger {
@@ -177,8 +218,8 @@ nav.scrolled { padding: 9px 0; box-shadow: var(--shadow-sm); background: color-m
 .section-header { text-align: left; margin-bottom: clamp(36px, 5vw, 56px); max-width: 60ch; }
 .section-header p { color: var(--ink-muted); max-width: 60ch; margin: 14px 0 0; font-size: 1.05rem; }
 .section-tag {
-  display: inline-block; color: var(--accent); font-size: 0.75rem; font-weight: 600;
-  letter-spacing: 0.08em; text-transform: uppercase; margin-bottom: 14px;
+  display: inline-block; color: var(--accent); font-size: 0.75rem; font-weight: 500;
+  letter-spacing: 0.16em; text-transform: uppercase; margin-bottom: 14px;
   font-family: var(--font-mono);
 }
 
@@ -186,24 +227,24 @@ nav.scrolled { padding: 9px 0; box-shadow: var(--shadow-sm); background: color-m
 .blog-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; }
 .blog-card {
   background: var(--surface); border: 1px solid var(--border);
-  border-radius: var(--radius); overflow: hidden;
+  border-radius: var(--radius); overflow: hidden; box-shadow: var(--shadow-md);
   display: flex; flex-direction: column;
   transition: transform var(--transition), box-shadow var(--transition), border-color var(--transition);
 }
 .blog-card-link { text-decoration: none; color: inherit; cursor: pointer; }
-.blog-card:hover { border-color: var(--border-strong); box-shadow: var(--shadow-md); transform: translateY(-2px); }
+.blog-card:hover { border-color: var(--accent); background: var(--card-hover); transform: translateY(-2px); }
 .blog-thumb { width: 100%; aspect-ratio: 16/9; object-fit: cover; background: var(--surface-2); }
 .blog-thumb-placeholder { width: 100%; aspect-ratio: 16/9; background: var(--surface-2); }
 .blog-body { padding: 20px 22px 22px; display: flex; flex-direction: column; gap: 8px; flex: 1; }
 .blog-tag {
   display: inline-block; padding: 4px 11px; border-radius: var(--radius-pill);
-  font-size: 0.72rem; font-weight: 600; letter-spacing: 0.01em;
-  font-family: var(--font-body);
+  font-size: 0.68rem; font-weight: 500; letter-spacing: 0.1em; text-transform: uppercase;
+  font-family: var(--font-mono);
   background: var(--accent-soft); color: var(--accent); width: fit-content;
 }
 .blog-title {
-  font-family: var(--font-display); font-size: 1.05rem; font-weight: 600; color: var(--ink);
-  line-height: 1.28; letter-spacing: -0.01em;
+  font-family: var(--font-display); font-size: 1.2rem; font-weight: 600; color: var(--deep);
+  line-height: 1.2; letter-spacing: -0.012em;
   overflow: hidden; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical;
 }
 .blog-excerpt {
@@ -221,9 +262,9 @@ footer {
 }
 .footer-grid { display: grid; grid-template-columns: 1.6fr 1fr 1fr; gap: 48px; margin-bottom: 44px; }
 .footer-brand { display: flex; flex-direction: column; gap: 12px; }
-.footer-brand-name { font-family: var(--font-display); font-size: 1.3rem; font-weight: 700; letter-spacing: -0.02em; }
+.footer-brand-name { font-family: var(--font-display); font-size: 1.3rem; font-weight: 600; letter-spacing: -0.01em; color: var(--deep); }
 .footer-brand p { color: var(--ink-muted); font-size: 0.9rem; max-width: 34ch; }
-.footer-heading { font-family: var(--font-body); font-size: 0.78rem; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; color: var(--ink-faint); margin-bottom: 16px; }
+.footer-heading { font-family: var(--font-mono); font-size: 0.72rem; font-weight: 500; letter-spacing: 0.14em; text-transform: uppercase; color: var(--ink-faint); margin-bottom: 16px; }
 .footer-links { display: flex; flex-direction: column; gap: 10px; }
 .footer-links a { color: var(--ink-muted); font-size: 0.9rem; transition: color var(--transition); }
 .footer-links a:hover { color: var(--accent); }
@@ -282,3 +323,24 @@ footer {
     transition-duration: 0.01ms !important;
   }
 }
+
+/* ===== PANEL (card with corner brackets) ===== */
+.panel {
+  --bw: 1px; --bs: 16px; --bi: 7px; --panel-surface: var(--surface);
+  position: relative; border-radius: var(--radius); box-shadow: var(--shadow-md);
+  background:
+    linear-gradient(var(--bracket),var(--bracket)) var(--bi) var(--bi) / var(--bs) var(--bw) no-repeat,
+    linear-gradient(var(--bracket),var(--bracket)) var(--bi) var(--bi) / var(--bw) var(--bs) no-repeat,
+    linear-gradient(var(--bracket),var(--bracket)) calc(100% - var(--bi)) var(--bi) / var(--bs) var(--bw) no-repeat,
+    linear-gradient(var(--bracket),var(--bracket)) calc(100% - var(--bi)) var(--bi) / var(--bw) var(--bs) no-repeat,
+    linear-gradient(var(--bracket),var(--bracket)) var(--bi) calc(100% - var(--bi)) / var(--bs) var(--bw) no-repeat,
+    linear-gradient(var(--bracket),var(--bracket)) var(--bi) calc(100% - var(--bi)) / var(--bw) var(--bs) no-repeat,
+    linear-gradient(var(--bracket),var(--bracket)) calc(100% - var(--bi)) calc(100% - var(--bi)) / var(--bs) var(--bw) no-repeat,
+    linear-gradient(var(--bracket),var(--bracket)) calc(100% - var(--bi)) calc(100% - var(--bi)) / var(--bw) var(--bs) no-repeat,
+    var(--panel-surface);
+}
+
+/* Page-level link colors must not override button text. */
+a.btn-primary, a.btn-primary:hover { color: var(--accent-ink) !important; }
+a.btn-ghost { color: var(--ink) !important; }
+a.btn-ghost:hover { color: var(--deep) !important; }

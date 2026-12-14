@@ -45,12 +45,11 @@
     .from('[data-hero="portrait"]', { y: 28, opacity: 0, scale: 0.985, duration: 0.9, ease: 'expo.out' }, '-=0.6');
 
   /* --- SECTION REVEALS (static sections). --- */
-  reveal('#social-proof', '#social-proof .proof-item');
-  reveal('#about',        '#about .about-intro, #about .about-body');
+  reveal('#community',    '#community .section-head, #community .panel');
+  reveal('#work',         '#work .section-head, #work .work-card');
+  reveal('#about',        '#about .section-head, #about .panel');
   reveal('#products',     '#products .home-head, #products .product-card');
   reveal('#testimonials', '#testimonials .home-head, #testimonials .quote');
-  reveal('#services',     '#services .home-head, #services .service-card');
-  reveal('#videos',       '#videos .home-head, #videos .video-card');
   reveal('#projects',     '#projects .home-head, #projects .proj-row');
   reveal('#contact',      '#contact .contact-band');
 
@@ -72,7 +71,7 @@
      (e.g. an observer edge case), force it visible. Motion is a bonus, never a
      gate on content. */
   setTimeout(function () {
-    gsap.utils.toArray('#social-proof .proof-item, #about .about-intro, #about .about-body, #products .product-card, #testimonials .quote, #services .service-card, #videos .video-card, #projects .proj-row, #contact .contact-band, #blog .blog-card, .home-head')
+    gsap.utils.toArray('main .section-head, main .panel, main .quote, #blog .blog-card')
       .forEach(function (el) {
         if (parseFloat(getComputedStyle(el).opacity) < 0.05) gsap.set(el, { opacity: 1, y: 0 });
       });

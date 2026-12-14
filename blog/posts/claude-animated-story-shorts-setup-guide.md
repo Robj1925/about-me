@@ -61,6 +61,6 @@ Claude then follows the skill in this order: topic and facts, script, voice, sho
 - Render time depends on your computer.
 - The story, the characters and the voice must be your own. The reference frames in the repo are from other channels and are for style study only, so do not publish them.
 - The MIT license covers the code and the docs.
-- I did not install or run the skill for my video. Your results can vary.
+- Your results can vary with your topic and your computer.
 
 The demo clips in my video and the picture on this page are from the skill author's demo (mromidev).

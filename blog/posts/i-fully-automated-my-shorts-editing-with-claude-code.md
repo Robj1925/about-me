@@ -12,7 +12,7 @@ tags:
   - Claude Skills
 ---
 
-This Short got over 30,000 views (34,600 on Instagram), and I did not open an editor for it. All I gave Claude Code was raw footage of me talking: 3 minutes and 21 seconds, flubs and all.
+I did not open an editor for this Short. All I gave Claude Code was raw footage of me talking: 3 minutes and 21 seconds, flubs and all.
 
 It cut the takes, removed the green screen, built the graphics, captions and sound, and at the end it checked its own work. The result is a 53 second Short. Here is every step, using the real files from that edit.
 

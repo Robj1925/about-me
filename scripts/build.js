@@ -57,7 +57,7 @@ function pickRelated(post, allPosts, limit = 3) {
 function postTemplate({ title, date, updated, tags, thumbnail, youtubeId, excerpt, htmlContent, slug, readTime, guide = false, related = [] }) {
   const tagBadges = (tags || []).map(t => `<span class="post-tag">${t}</span>`).join('');
   // The hero sits below the video on video posts (so lazy), and is the LCP element otherwise.
-  // Guide posts (the page a TikTok / Instagram DM sends): no hero image, the links come first.
+  // Guide posts (the page a TikTok DM sends): no hero image, the links come first.
   const heroImage = thumbnail && !guide
     ? `<img src="../${thumbnail}" alt="${title} thumbnail" class="post-hero-img" width="1600" height="900" ${youtubeId ? 'loading="lazy" decoding="async"' : 'fetchpriority="high"'} />`
     : '';

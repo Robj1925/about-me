@@ -10,6 +10,7 @@ tags:
   - Remotion
   - Free Tools
 guide: true
+youtubeId: "BWDA_NrozFw"
 ---
 
 This page is the setup guide for Claude Animated Shorts, the free skill from my video.

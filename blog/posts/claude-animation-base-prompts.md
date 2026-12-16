@@ -45,25 +45,19 @@ No dedicated graphics card? The watercolor fills render slowly (seconds per fram
 
 Same request as the "before" clip. The only added words are the first part.
 
-```text
-Read ANIMATION_GUIDE.md, then make a 15-second video of Clawd trying to catch a butterfly.
-```
+> Read ANIMATION_GUIDE.md, then make a 15-second video of Clawd trying to catch a butterfly.
 
 ## Prompt 1: tell it the story
 
 A one line prompt works, but a short story gives Claude more to act out.
 
-```text
-Read ANIMATION_GUIDE.md. Make a 20-second video: Clawd is a video editor at 2 AM. A huge pile of film reels falls on the desk. Clawd panics, then gets an idea, and the reels fly onto the screen as one finished film. End on Clawd asleep on the keyboard, happy.
-```
+> Read ANIMATION_GUIDE.md. Make a 20-second video: Clawd is a video editor at 2 AM. A huge pile of film reels falls on the desk. Clawd panics, then gets an idea, and the reels fly onto the screen as one finished film. End on Clawd asleep on the keyboard, happy.
 
 ## Prompt 2: storyboard first
 
 Check the story before Claude spends time rendering.
 
-```text
-Read ANIMATION_GUIDE.md. I want a 15-second video of Clawd trying to catch a butterfly. Show me the storyboard first and wait for my OK before you write any code.
-```
+> Read ANIMATION_GUIDE.md. I want a 15-second video of Clawd trying to catch a butterfly. Show me the storyboard first and wait for my OK before you write any code.
 
 Then reply with your change (for example, "make the butterfly land on his nose at the end"), and say OK.
 

@@ -3,6 +3,7 @@ title: "Claude Animation Base: Setup and Every Prompt From My Video"
 date: "2026-12-16"
 excerpt: "How to set up the free Claude Animation Base kit, the exact prompts from my video, and the 4 mistakes it fixes when Claude makes cartoons on its own."
 thumbnail: "assets/images/blog-thumbnails/claude-animation-base-prompts.jpg"
+youtubeId: "Q9bNyEc0xNI"
 tags:
   - Claude Code
   - AI Animation

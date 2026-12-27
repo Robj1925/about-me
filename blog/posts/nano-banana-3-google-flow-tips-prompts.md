@@ -8,6 +8,7 @@ tags:
   - Google Flow
   - AI Image Editing
   - Prompts
+youtubeId: "hAQifUNCY-U"
 guide: true
 ---
 

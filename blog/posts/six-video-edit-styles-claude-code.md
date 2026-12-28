@@ -1,21 +1,85 @@
 ---
 title: "6 Video Edit Styles for Claude Code: Copy the Style Files"
 date: "2026-12-27"
-excerpt: "Six video edit styles made with Claude Opus 5.6. Each style file has the prompt, the rules and the exact numbers. Copy one and use it on your own video."
+excerpt: "Every prompt from the video, plus six edit styles made with Claude Opus 5.6. Each style file has the prompt, the rules and the exact numbers. Copy one and use it on your own video."
 thumbnail: "assets/images/blog-thumbnails/six-video-edit-styles-claude-code.jpg"
 tags:
   - Claude Code
   - Claude Opus 5.6
   - Video Editing
   - AI Video
+  - Prompts
 guide: true
 ---
 
-These are the six edit styles from my video. Each style file has the prompt, the rules and the exact numbers, measured from the real edit.
+This page has every prompt from my video, in order, and the six edit styles as files. Each style file has the prompt, the rules and the exact numbers, measured from the real edit.
 
 Get the system I use to edit my own videos in the [AI Academy community on Skool](https://www.skool.com/ai-academy-with-robby-6849/about).
 
 ![Six video edit styles: Case File, Silver Screen, Cutout, Ink, Grid and Knockout](/assets/images/blog/six-edit-styles.jpg)
+
+## Every prompt from the video
+
+You need the Claude app with [Claude Code](https://claude.com/claude-code) and a paid plan. If a paid plan is not possible now, watch [my Short about running Claude Code for free](https://youtube.com/shorts/jop5vyvJ5KQ).
+
+### 1. Install the four free tools
+
+Open Claude Code and send this:
+
+> Check if I have FFmpeg, HyperFrames, Whisper, and Librosa. Install the ones that are missing and test each one on a short clip.
+
+Read what Claude wants to run, then approve it. You do this one time on each computer.
+
+| Tool | What it does |
+|---|---|
+| [FFmpeg](https://ffmpeg.org/) | Cuts and joins the clips, adds the sound, makes the final file |
+| [HyperFrames](https://github.com/heygen-com/hyperframes) | Turns a web page into a video, for titles and graphics |
+| [Whisper](https://github.com/openai/whisper) | Writes down every word with its time |
+| [Librosa](https://librosa.org/) | Finds the beat in your song |
+
+### 2. Make one folder for one kind of video
+
+Put three things in it: your footage, the videos that you want to copy, and one rules file with the name `CLAUDE.md`. Claude reads that file at the start of every session. Then open the folder in the Code tab of the Claude app and pick Opus 5.6.
+
+### 3. Keep the session clean
+
+Type this command to see how full the conversation is:
+
+> /context
+
+Use one session for one edit. When the video is done, save what you learned in `CLAUDE.md`, close the session and start a new one.
+
+### 4. Turn your idea into a plan
+
+> Make me a skill called edit plan. When I ask for an edit, don't start. First, write what happens in each part with the time, the text, the sound, and what you will not touch. Then wait for my yes.
+
+### 5. Copy a style
+
+Copy the link of an edit that you like and give it to Claude with your own clip. If Claude cannot open the link, put the video file in your references folder. Then send this:
+
+> Study this video frame by frame. Write down every cut, every text, every move, and every sound with the time. Don't build anything yet. When the list is done, make my clip in that style and copy the style only. Their footage, their music, and their logo stay with them.
+
+### 6. Get a second opinion
+
+> Start a new agent that hasn't seen this work yet. Give it my reference and my edit, and list every difference with the time.
+
+A good note has a time and a problem: "At 11 seconds, the arm breaks into blocks."
+
+### 7. Lock the style with numbers
+
+Send this when you love a video:
+
+> This is the look I want to keep. Measure the text size, the length of every shot, the cuts on the beat, and the music level under the voice. Write those numbers into CLAUDE.md as rules, and test every new edit against them first.
+
+### 8. Teach Claude your taste
+
+Send this at the end of every edit:
+
+> Go through all the notes I gave you today and add them to my rules.
+
+### If something is confusing
+
+> What is FFmpeg? Explain it like I'm new and draw me a picture.
 
 ## Pick a style
 

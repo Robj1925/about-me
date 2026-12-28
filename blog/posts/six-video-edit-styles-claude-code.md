@@ -9,6 +9,7 @@ tags:
   - Video Editing
   - AI Video
   - Prompts
+youtubeId: "i8ld6i5RqFo"
 guide: true
 ---
 

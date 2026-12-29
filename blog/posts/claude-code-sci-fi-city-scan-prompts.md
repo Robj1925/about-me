@@ -9,6 +9,7 @@ tags:
   - AI Video
   - Open Data
   - Prompts
+youtubeId: "A9Cs1r8yZwo"
 guide: true
 ---
 

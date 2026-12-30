@@ -9,6 +9,7 @@ tags:
   - AI Animation
   - AI Video
   - Prompts
+youtubeId: "cOsC0aXpzCM"
 guide: true
 ---
 

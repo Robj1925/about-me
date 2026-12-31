@@ -3,6 +3,7 @@ title: "How to Edit Videos with Claude Code: Every Message to Copy (Beginner Gui
 date: "2026-12-31"
 excerpt: "Every message from the video, in order: test your setup, install the video editor in Claude, and edit your first practice clip. You do not need to know how to edit or code."
 thumbnail: "assets/images/blog-thumbnails/how-to-edit-videos-with-claude-code-beginner-guide.jpg"
+youtubeId: "H4ge7O8BGNs"
 tags:
   - Claude Code
   - Claude Skills

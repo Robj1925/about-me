@@ -9,6 +9,7 @@ tags:
   - AI Animation
   - Creative Coding
   - Prompts
+youtubeId: "U8bYfUV5EuU"
 guide: true
 ---
 

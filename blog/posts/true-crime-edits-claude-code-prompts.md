@@ -9,6 +9,7 @@ tags:
   - Video Editing
   - Three.js
   - Prompts
+youtubeId: "Ab9bgtY6aeU"
 guide: true
 ---
 

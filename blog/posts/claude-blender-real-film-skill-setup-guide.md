@@ -3,6 +3,7 @@ title: "Realistic 3D Films with Claude and Blender: Free Skill and Prompts"
 date: "2027-01-01"
 excerpt: "The free Claude Code skill and both prompts from my Moon film video. Write one sentence, and Claude makes a realistic 3D picture or short film in Blender on your own computer."
 thumbnail: "assets/images/blog-thumbnails/claude-blender-real-film-skill-setup-guide.jpg"
+youtubeId: "XNdeftjQPgQ"
 tags:
   - Claude Code
   - Claude Skills
